@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 850 220" role="img" aria-label="infernogood animated dino banner">
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 850 220" role="img" aria-label="Arseniy Deys (infernogood) — C++, Python, Godot 4 and Aurora OS">
   <defs>
     <style>
       <![CDATA[
@@ -123,6 +123,9 @@
       .flash-good { animation: flashGood 10s ease-in-out infinite; }
       .game-ui { animation: gameUi 10s ease-in-out infinite; }
       .final-hero { animation: finalHero 10s ease-in-out infinite; }
+      @media (max-width: 520px) {
+        .subtitle { font-size: 26px; letter-spacing: 1px; }
+      }
       @media (prefers-reduced-motion: reduce) {
         svg * { animation: none !important; }
         .dino, .ground, .move-in, .move-fer, .move-no, .move-good, .game-ui { display: none; }
@@ -247,6 +250,6 @@
       <tspan fill="#666666"> // </tspan>
       <tspan fill="#FFFFFF">INFERNOGOOD</tspan>
     </text>
-    <text x="0" y="34" text-anchor="middle" font-size="12" fill="#777777" letter-spacing="2">C++ &amp; PYTHON ENGINEER • SYSTEMS • OMSTU STUDENT</text>
+    <text x="0" y="42" class="subtitle" text-anchor="middle" font-size="19" fill="#B5B5B5" letter-spacing="2">C++ · PYTHON · GODOT 4 · AURORA OS</text>
   </g>
 </svg>
