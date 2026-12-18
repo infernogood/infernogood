@@ -123,6 +123,11 @@
       .flash-good { animation: flashGood 10s ease-in-out infinite; }
       .game-ui { animation: gameUi 10s ease-in-out infinite; }
       .final-hero { animation: finalHero 10s ease-in-out infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        svg * { animation: none !important; }
+        .dino, .ground, .move-in, .move-fer, .move-no, .move-good, .game-ui { display: none; }
+        .final-hero { transform: translate(425px,110px); }
+      }
       ]]>
     </style>
   </defs>
